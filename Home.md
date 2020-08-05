@@ -2,13 +2,13 @@
 This setup is optimized for a single 1366x768 display and a Swedish Qwerty keyboard layout, but it can be customized to fit virtually any specifications. 
 
 # Window Manger
-I use [suckless's dynamic window manager,](https://dwm.suckless.org/) frequently abbreviated as dwm. My fork of dwm builds on Luke Smith's fork of dwm and contains a few extra features. Below is a comprehensive list of patches applied to my dwm build:
+I use [suckless's dynamic window manager,](https://dwm.suckless.org/) frequently abbreviated as dwm. My fork of dwm builds on [Luke Smith's](https://github.com/LukeSmithxyz/) fork of dwm and contains a few extra features. Below is a comprehensive list of patches applied to my dwm build:
 * [fakefullscreen](https://dwm.suckless.org/patches/fakefullscreen/)
 * [vanitygaps](https://dwm.suckless.org/patches/vanitygaps/)
 * [fibonacci](https://dwm.suckless.org/patches/fibonacci/)
-* 
-* 
-* 
-* 
-* 
-* 
+* [ipc](https://dwm.suckless.org/patches/ipc/)
+* [anybar](https://dwm.suckless.org/patches/anybar/)
+* [centeredmaster](https://dwm.suckless.org/patches/centeredmaster/)
+* [deck](https://dwm.suckless.org/patches/deck/)
+* [bottomstack](https://dwm.suckless.org/patches/bottomstack/)
+* [swallow](https://dwm.suckless.org/patches/swallow/)
